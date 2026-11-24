@@ -2,11 +2,11 @@
 
 **CONALEP Plantel Tijuana II**
 
-**Redactoras:** Arami Yanali Araujo Alvarado y Rodríguez Nájera Dulce
+**Redactoras:** Peraza Sevilla Yosselin Carolina.
 
-**Carrera:** Informática
+**Carrera:** Informática.
 
-**Líder de proyecto:** Luna Bringas Brallan Roberto
+**Líder de proyecto:** Luna Bringas Brallan Roberto.
 
 Tijuana, Baja California — 12 de noviembre de 2026
 
