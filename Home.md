@@ -102,7 +102,7 @@ Todos los ejemplos están escritos con recursos visuales y escritos únicamente.
 El programa más sencillo, el cual muestra un mensaje en la pantalla.
 
 ```cpp
-#include "proyectosteam-0.3.h"
+#include "coutigo0.1"
 
 // Funcion principal del programa
 entero principal() {
@@ -116,7 +116,7 @@ entero principal() {
 ```
 ## Ejemplo 2: Mayor o menor de edad
 ```cpp
-#include "proyectosteam-0.3.h"
+#include "coutigo0.1"
 
 // Variable para guardar la edad
 entero edad;
