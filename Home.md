@@ -1,4 +1,4 @@
-# PROYECTO COUTIGO
+# BIBLIOTECA COUTIGO
 
 **CONALEP Plantel Tijuana II**
 
