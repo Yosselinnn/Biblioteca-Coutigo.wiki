@@ -34,7 +34,7 @@ El presente proyecto se conforma por:
 - **Tester/QA:** Benítez Rivera Guadalupe Xiomara
 - **Redactor Técnico:** Araujo Alvarado Arami Yanali, Rodríguez Nájera Dulce Margarita
 - **Creador de Ejemplos:** Díaz Ocaña Reyna Valentina, García Ochoa Samuel Ignacio, Iturbide López Melanie Amaia
-- **Validador de Inclusión:** Corona Bautista Óscar Armando
+- **Validador de Inclusión:** Corona Bautista Oscar Armando
 
 ---
 
